@@ -1,0 +1,16 @@
+1 - Explique qual é a função do arquivo index.php no projeto.
+O index.php é o arquivo principal do projeto. Ele inicia a aplicação, carrega as configurações e direciona as requisições para as partes corretas do sistema.
+2 - Descreva a responsabilidade do arquivo db/conexao.php.
+O arquivo db/conexao.php é responsável por criar e configurar a conexão com o banco de dados e disponibilizá-la para ser usada em outras partes do sistema, evitando repetição de código.
+3 - Explique para que serve o arquivo cadastrar_usuarios.php.
+O arquivo cadastrar_usuarios.php serve para processar o cadastro de novos usuários em um sistema.
+Em três passos rápidos, ele:
+Recebe os dados preenchidos no formulário (nome, e-mail, senha).
+4- Qual é a função do arquivo cadastrar_produtos.php dentro da aplicação?
+Salva tudo com segurança no banco de dados e avisa se o cadastro deu certo.
+5 - Pedido: O navegador transforma o link digitado no endereço real do servidor (IP) e pede a página.Processamento: O servidor recebe o pedido, valida o usuário e monta os dados da página principal.Entrega: O navegador recebe esses dados (HTML, CSS e código) e desenha a interface na tela.
+6 - Explique como o sistema realiza o cadastro de um novo pedido. Cadastro: O usuário envia os dados via formulário (POST), o PHP valida e os grava no banco com o comando INSERT.
+7 - Qual arquivo é responsável por estabelecer a comunicação entre a aplicação PHP e o banco de dados?
+Arquivo de Conexão: É o arquivo de configuração (geralmente conexao.php), que usa PDO ou MySQLi para conectar o PHP ao banco de dados.
+8 - Descreva como o sistema exibe os pedidos cadastrados para o usuário.]
+ Exibição: O PHP busca os dados no banco com o comando SELECT e usa um laço de repetição (foreach) para desenhar a lista em HTML na tela.
